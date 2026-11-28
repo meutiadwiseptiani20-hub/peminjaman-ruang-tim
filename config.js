@@ -1,1 +1,1 @@
-const maxDurasiJam = 5;
+const maxDurasiJam = 3;
